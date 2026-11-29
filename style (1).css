@@ -1,0 +1,88 @@
+/* ---------- Page ---------- */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0b1026;            /* night sky over Victoria Harbour */
+  color: #e8ecff;
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+#app {
+  max-width: 760px;
+  width: 100%;
+  padding: 32px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 0;
+  color: #7ee0ff;
+  text-shadow: 0 0 12px #2fb7ff;  /* neon sign glow */
+}
+
+h2 { color: #ffd36e; }
+
+.subtitle { color: #a9b3d9; margin-bottom: 32px; }
+
+.story {
+  text-align: left;
+  background: #151c3d;
+  border-left: 4px solid #ff5ea8;
+  padding: 12px 16px;
+  border-radius: 6px;
+  line-height: 1.5;
+}
+
+.lesson {
+  text-align: left;
+  background: #10301f;
+  border-left: 4px solid #5dff9e;
+  padding: 12px 16px;
+  border-radius: 6px;
+  line-height: 1.5;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  background: #ff5ea8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:hover { background: #ff7fbb; }
+button:disabled { background: #555; cursor: default; }
+
+button.filter { background: #2f6bff; font-size: 1.2rem; }
+button.filter.chosen { background: #ffd36e; color: #222; }
+
+/* ---------- Photons (qubits) ---------- */
+.photon {
+  display: inline-block;
+  width: 48px;
+  height: 48px;
+  line-height: 48px;
+  margin: 4px;
+  border-radius: 50%;
+  background: #1f2a5c;
+  border: 2px solid #7ee0ff;
+  font-size: 1.6rem;
+}
+.photon.hidden { color: transparent; background: #3a2a5c; }
+.photon.hidden::after { content: "?"; color: #e8ecff; }
+
+/* ---------- Tables ---------- */
+table { margin: 12px auto; border-collapse: collapse; }
+td, th { border: 1px solid #34407a; padding: 6px 10px; }
+.good { color: #5dff9e; }
+.bad  { color: #ff6b6b; }
+
+/* Long rows of bits (Job 5): smaller cells, scroll sideways on small screens */
+.scroll { overflow-x: auto; }
+table.bits td, table.bits th { padding: 4px 5px; font-size: 0.9rem; }
