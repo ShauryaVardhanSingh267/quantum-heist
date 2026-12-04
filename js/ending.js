@@ -54,9 +54,19 @@ const ending = {
         <p><b>BB84:</b> sharing a secret key where any spy leaves fingerprints.</p>
         <p><b>Entanglement:</b> linked photons that always agree, but can't send messages.</p>
       </div>
-      <button onclick="showMenu()">Back to jobs</button>
+      <button onclick="ending.theEnd()">Finish</button>
     `);
-  }
+  },theEnd: function () {
+  show(`
+    <h2>THE END</h2>
+    <div class="story">
+      <p>Uncle Raj hangs up his forger's coat. Physics won this time.</p>
+      <p>Thanks for playing Quantum Heist!</p>
+      <p><i>Made by Shaurya for CCST</i></p>
+    </div>
+    <button onclick="location.reload()">Play again</button>
+  `);
+}
 };
 
 levels.push(ending);
