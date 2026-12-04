@@ -20,11 +20,12 @@ const level2 = {
     this.wins = 0;
     show(`
       <h2>Job 2: Copy the banknote</h2>
+      <img src="images/forger.png" alt="The forger's mistake" width="300">
       <div class="story">
         <p>Uncle Raj drops a real $1000 Harbour Quantum Bank note on the table.</p>
         <p>"This note has ${this.size} photons. The bank wrote down each photon's
         filter and bit in a secret book. Make me a copy good enough to fool the bank."</p>
-      </div>
+      </div> 
       <div class="lesson">
         <p>Why not just photocopy the photons? The <b>no-cloning theorem</b> says
         no machine can copy an unknown quantum state. So the only way is to

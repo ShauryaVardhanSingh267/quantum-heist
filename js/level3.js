@@ -15,6 +15,7 @@ const level3 = {
     this.tries = 0;
     show(`
       <h2>Job 3: Steal the key</h2>
+      <img src="images/spy.png" alt="Spy on the harbour cable" width="300">
       <div class="story">
         <p>The bank's two vaults, one in Central and one in Tsim Sha Tsui,
         share a secret password called a <b>key</b>. Alice (Central) sends photons
