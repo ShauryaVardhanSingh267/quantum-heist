@@ -21,7 +21,7 @@ const level2 = {
     show(`
       <h2>Job 2: Copy the banknote</h2>
       <div class="story">
-        <p>Uncle Lam drops a real $1000 Harbour Quantum Bank note on the table.</p>
+        <p>Uncle Raj drops a real $1000 Harbour Quantum Bank note on the table.</p>
         <p>"This note has ${this.size} photons. The bank wrote down each photon's
         filter and bit in a secret book. Make me a copy good enough to fool the bank."</p>
       </div>
